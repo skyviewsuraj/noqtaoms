@@ -1,0 +1,22 @@
+/* OMS Custom Styles — extend or override Bootstrap here */
+
+/* Smooth page transitions */
+body {
+    transition: background-color 0.2s ease;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #c1c1c1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #a8a8a8; }
+
+/* DataTables override */
+.dataTables_wrapper .dataTables_filter input {
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    padding: 4px 10px;
+}
+
+/* Object-fit utility */
+.object-fit-cover { object-fit: cover; }
